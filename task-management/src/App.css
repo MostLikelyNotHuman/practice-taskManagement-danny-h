@@ -1,0 +1,40 @@
+html {
+    background-color: rgb(133, 141, 150);
+}
+
+#root {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: larger;
+    color: rgb(42, 42, 42);
+    
+}
+
+h2, h3 {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(129, 206, 225);
+    padding: 10px;
+    margin: 0;
+    border-radius: 15px;
+}
+
+h3 {
+    background-color: rgb(179, 224, 235);
+}
+
+#task-description, #task-list {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: aliceblue;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+#task-description {
+    text-align: center;
+}
+
+:visited {
+    color:rgb(60, 99, 122);
+}
